@@ -1,7 +1,7 @@
 url: https://my.ngr.com.au/api/v2/web_service/service_test
-status: down
-code: 403
-responseTime: 67
-lastUpdated: 2026-12-18T22:17:12.165Z
+status: up
+code: 200
+responseTime: 872
+lastUpdated: 2026-12-18T22:24:43.439Z
 startTime: 2022-02-17T01:40:18.000Z
 generator: Upptime <https://github.com/upptime/upptime>
