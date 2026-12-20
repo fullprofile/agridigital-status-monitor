@@ -86,16 +86,16 @@
     "url": "https://my.ngr.com.au/api/v2/web_service/service_test",
     "icon": "https://icons.duckduckgo.com/ip3/my.ngr.com.au.ico",
     "slug": "ngr-system-status",
-    "status": "down",
+    "status": "up",
     "uptime": "99.80%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "99.32%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.94%",
     "uptimeYear": "99.93%",
-    "time": 891,
-    "timeDay": 328,
-    "timeWeek": 654,
-    "timeMonth": 765,
+    "time": 890,
+    "timeDay": 428,
+    "timeWeek": 652,
+    "timeMonth": 761,
     "timeYear": 872,
     "dailyMinutesDown": {
       "2026-03-17": 50,
@@ -109,7 +109,7 @@
       "2026-09-18": 27,
       "2026-11-21": 8,
       "2026-12-18": 8,
-      "2026-12-20": 0
+      "2026-12-20": 10
     }
   },
   {
